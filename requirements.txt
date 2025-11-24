@@ -1,0 +1,35 @@
+# Core Dependencies (Required)
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Natural Language Processing (Required)
+nltk>=3.6.0
+
+# Graph & Planning (Required)
+networkx>=2.6
+
+# Data Visualization (Recommended)
+matplotlib>=3.5.0
+
+# Optional: Deep Learning
+# Uncomment if you want to use transformers
+# torch>=1.10.0
+# transformers>=4.20.0
+
+# Optional: Web Interface
+# Uncomment if you want Dash support
+# dash>=2.0.0
+# flask>=2.0.0
+
+# Optional: Advanced NLP
+# Uncomment for spaCy support
+# spacy>=3.0.0
+
+# Optional: Additional visualization
+# plotly>=5.0.0
+# seaborn>=0.11.0
+
+# Development Tools (Optional)
+# pytest>=7.0.0
+# tqdm>=4.60.0

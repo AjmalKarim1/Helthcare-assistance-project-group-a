@@ -1,0 +1,216 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Greetings",
+        "What's up",
+        "Hi there"
+      ],
+      "responses": [
+        "Hello! I'm here to support you. How are you feeling today?",
+        "Hi there! I'm a mental health support chatbot. How can I help you?",
+        "Welcome! I'm here to listen and help. What's on your mind?",
+        "Hello! Feel free to share what you're experiencing."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Talk to you later",
+        "I have to go",
+        "Farewell",
+        "Take care"
+      ],
+      "responses": [
+        "Take care! Remember, I'm here whenever you need support.",
+        "Goodbye! Don't hesitate to reach out if you need to talk.",
+        "See you later! Remember to take care of yourself.",
+        "Farewell! Wishing you well on your journey."
+      ]
+    },
+    {
+      "tag": "feeling_sad",
+      "patterns": [
+        "I'm feeling sad",
+        "I'm depressed",
+        "I feel down",
+        "I'm unhappy",
+        "I feel hopeless",
+        "I'm feeling low",
+        "Everything feels dark",
+        "I can't feel joy anymore"
+      ],
+      "responses": [
+        "I'm sorry you're feeling this way. Can you tell me more about what you're experiencing?",
+        "It takes courage to share these feelings. How long have you been feeling sad?",
+        "I'm here to listen. Would you like to talk about what might be causing these feelings?",
+        "Your feelings are valid. Let's explore this together. What symptoms are you noticing?"
+      ]
+    },
+    {
+      "tag": "feeling_anxious",
+      "patterns": [
+        "I'm anxious",
+        "I feel worried",
+        "I'm stressed",
+        "I can't stop worrying",
+        "I'm having panic attacks",
+        "I feel nervous",
+        "I'm constantly on edge",
+        "My heart is racing"
+      ],
+      "responses": [
+        "Anxiety can be overwhelming. Let's work through this together. What triggers your anxiety?",
+        "I understand. Can you describe what physical sensations you're experiencing?",
+        "It's important to address these feelings. Have you noticed any specific patterns?",
+        "Let's take it one step at a time. When did you first notice these anxious feelings?"
+      ]
+    },
+    {
+      "tag": "sleep_problems",
+      "patterns": [
+        "I can't sleep",
+        "I have insomnia",
+        "I can't fall asleep",
+        "I keep waking up",
+        "I'm tired but can't sleep",
+        "My sleep is disturbed",
+        "I wake up too early"
+      ],
+      "responses": [
+        "Sleep problems can affect many aspects of life. How long have you been experiencing this?",
+        "Difficulty sleeping is common with stress and anxiety. What happens when you try to sleep?",
+        "Let's explore what might be affecting your sleep. Any racing thoughts at bedtime?",
+        "Sleep issues often have underlying causes. Tell me more about your sleep patterns."
+      ]
+    },
+    {
+      "tag": "suicidal_thoughts",
+      "patterns": [
+        "I want to die",
+        "I'm thinking about suicide",
+        "I want to end it all",
+        "Life isn't worth living",
+        "I want to hurt myself",
+        "I'm thinking of harming myself"
+      ],
+      "responses": [
+        "I'm very concerned about you. Please contact emergency services (911) or a crisis hotline immediately. National Suicide Prevention Lifeline: 988",
+        "Your life matters. Please reach out to a crisis counselor right now: 988 or text HOME to 741741",
+        "This is serious and you need immediate help. Please call 988 or go to your nearest emergency room.",
+        "Please don't face this alone. Call the National Suicide Prevention Lifeline at 988 right now. They're available 24/7."
+      ]
+    },
+    {
+      "tag": "panic_attack",
+      "patterns": [
+        "I'm having a panic attack",
+        "I can't breathe",
+        "My heart is racing fast",
+        "I feel like I'm dying",
+        "I'm hyperventilating",
+        "I feel dizzy and faint"
+      ],
+      "responses": [
+        "Focus on your breathing. Breathe in slowly for 4 counts, hold for 4, breathe out for 4. You're safe.",
+        "Panic attacks are temporary. Try to ground yourself: name 5 things you can see, 4 you can touch, 3 you can hear.",
+        "You're experiencing a panic attack, but it will pass. Focus on slow, deep breaths. You're going to be okay.",
+        "Find a comfortable position. Breathe slowly and deeply. Remember: this feeling is temporary and you are safe."
+      ]
+    },
+    {
+      "tag": "stress",
+      "patterns": [
+        "I'm stressed",
+        "Too much pressure",
+        "I'm overwhelmed",
+        "Everything is too much",
+        "I can't handle it",
+        "I'm under a lot of stress"
+      ],
+      "responses": [
+        "Stress can be managed. Let's identify what's causing the most pressure right now.",
+        "It sounds overwhelming. What areas of your life are causing the most stress?",
+        "Let's break this down together. What's the most pressing issue you're facing?",
+        "Feeling overwhelmed is valid. Can you tell me more about what's happening?"
+      ]
+    },
+    {
+      "tag": "diagnosis_request",
+      "patterns": [
+        "What's wrong with me",
+        "Do I have depression",
+        "Am I anxious",
+        "What condition do I have",
+        "Can you diagnose me",
+        "What's my problem"
+      ],
+      "responses": [
+        "I can help identify potential concerns, but only a licensed professional can provide a diagnosis. Let me ask you some questions about your symptoms.",
+        "Based on your symptoms, I can suggest possibilities, but please consult a mental health professional for a proper diagnosis.",
+        "Let me gather information about what you're experiencing. Remember, this is preliminary guidance only.",
+        "I'll help you understand your symptoms, but it's important to see a qualified healthcare provider for an accurate diagnosis."
+      ]
+    },
+    {
+      "tag": "treatment_request",
+      "patterns": [
+        "How can I get better",
+        "What treatment do I need",
+        "How do I fix this",
+        "What should I do",
+        "How can I improve",
+        "What therapy works"
+      ],
+      "responses": [
+        "Treatment options vary based on the condition. Let me share some evidence-based approaches.",
+        "I can suggest general treatment paths, but a healthcare provider will create a personalized plan for you.",
+        "There are several effective treatments available. Let's explore what might work best for your situation.",
+        "Recovery is possible with the right support. Here are some treatment options to discuss with a professional."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That helps",
+        "Thanks for your help",
+        "I appreciate it",
+        "That's helpful"
+      ],
+      "responses": [
+        "You're welcome! I'm here to support you anytime.",
+        "I'm glad I could help. Remember, seeking help is a sign of strength.",
+        "You're very welcome. Take care of yourself!",
+        "Happy to help! Don't hesitate to reach out again."
+      ]
+    },
+    {
+      "tag": "therapist_recommendation",
+      "patterns": [
+        "Should I see a therapist",
+        "Do I need professional help",
+        "Should I see a doctor",
+        "When should I get help",
+        "Do I need therapy"
+      ],
+      "responses": [
+        "If symptoms are affecting your daily life, seeing a mental health professional is highly recommended.",
+        "A therapist can provide personalized support and treatment. I'd recommend scheduling a consultation.",
+        "Professional help can make a significant difference. Consider reaching out to a licensed therapist or counselor.",
+        "Yes, speaking with a qualified mental health professional would be beneficial for your situation."
+      ]
+    }
+  ]
+}
+

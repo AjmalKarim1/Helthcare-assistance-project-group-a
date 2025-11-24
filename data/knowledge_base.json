@@ -1,0 +1,277 @@
+{
+  "mental_health_conditions": [
+    {
+      "id": "depression",
+      "name": "Major Depressive Disorder",
+      "category": "mood_disorder",
+      "symptoms": [
+        "persistent sadness",
+        "loss of interest",
+        "fatigue",
+        "sleep disturbances",
+        "appetite changes",
+        "difficulty concentrating",
+        "feelings of worthlessness",
+        "suicidal thoughts",
+        "low energy",
+        "hopelessness"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Cognitive Behavioral Therapy (CBT)",
+        "Antidepressant medication",
+        "Exercise and physical activity",
+        "Mindfulness meditation",
+        "Support groups"
+      ],
+      "description": "A mood disorder causing persistent feelings of sadness and loss of interest"
+    },
+    {
+      "id": "anxiety",
+      "name": "Generalized Anxiety Disorder",
+      "category": "anxiety_disorder",
+      "symptoms": [
+        "excessive worry",
+        "restlessness",
+        "difficulty concentrating",
+        "irritability",
+        "muscle tension",
+        "sleep problems",
+        "panic attacks",
+        "racing thoughts",
+        "feeling on edge",
+        "nervousness"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Cognitive Behavioral Therapy (CBT)",
+        "Relaxation techniques",
+        "Anti-anxiety medication",
+        "Exposure therapy",
+        "Deep breathing exercises"
+      ],
+      "description": "Excessive, uncontrollable worry about various aspects of daily life"
+    },
+    {
+      "id": "panic_disorder",
+      "name": "Panic Disorder",
+      "category": "anxiety_disorder",
+      "symptoms": [
+        "sudden panic attacks",
+        "rapid heartbeat",
+        "sweating",
+        "trembling",
+        "shortness of breath",
+        "chest pain",
+        "fear of losing control",
+        "fear of dying",
+        "dizziness",
+        "numbness"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Cognitive Behavioral Therapy (CBT)",
+        "Panic-focused psychotherapy",
+        "SSRIs medication",
+        "Breathing exercises",
+        "Gradual exposure therapy"
+      ],
+      "description": "Recurrent unexpected panic attacks and fear of future attacks"
+    },
+    {
+      "id": "social_anxiety",
+      "name": "Social Anxiety Disorder",
+      "category": "anxiety_disorder",
+      "symptoms": [
+        "fear of social situations",
+        "fear of being judged",
+        "avoiding social events",
+        "blushing",
+        "sweating in social settings",
+        "trembling voice",
+        "difficulty making eye contact",
+        "nausea in social situations",
+        "extreme self-consciousness",
+        "fear of embarrassment"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Cognitive Behavioral Therapy (CBT)",
+        "Exposure therapy",
+        "Social skills training",
+        "SSRIs medication",
+        "Beta-blockers for physical symptoms"
+      ],
+      "description": "Intense fear of being negatively evaluated in social situations"
+    },
+    {
+      "id": "ptsd",
+      "name": "Post-Traumatic Stress Disorder",
+      "category": "trauma_disorder",
+      "symptoms": [
+        "flashbacks",
+        "nightmares",
+        "severe anxiety",
+        "avoidance of triggers",
+        "negative thoughts",
+        "emotional numbness",
+        "hypervigilance",
+        "irritability",
+        "difficulty sleeping",
+        "intrusive memories"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Trauma-focused CBT",
+        "EMDR (Eye Movement Desensitization)",
+        "Exposure therapy",
+        "Antidepressants",
+        "Support groups"
+      ],
+      "description": "Mental health condition triggered by experiencing or witnessing a traumatic event"
+    },
+    {
+      "id": "ocd",
+      "name": "Obsessive-Compulsive Disorder",
+      "category": "anxiety_disorder",
+      "symptoms": [
+        "intrusive thoughts",
+        "repetitive behaviors",
+        "fear of contamination",
+        "excessive cleaning",
+        "checking behaviors",
+        "need for symmetry",
+        "unwanted thoughts",
+        "compulsive counting",
+        "hoarding",
+        "mental rituals"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Exposure and Response Prevention (ERP)",
+        "Cognitive Behavioral Therapy (CBT)",
+        "SSRIs medication",
+        "Mindfulness techniques",
+        "Family therapy"
+      ],
+      "description": "Pattern of unwanted thoughts and fears leading to repetitive behaviors"
+    },
+    {
+      "id": "bipolar",
+      "name": "Bipolar Disorder",
+      "category": "mood_disorder",
+      "symptoms": [
+        "mood swings",
+        "manic episodes",
+        "depressive episodes",
+        "increased energy",
+        "decreased need for sleep",
+        "racing thoughts",
+        "risky behavior",
+        "extreme sadness",
+        "loss of interest",
+        "grandiose thinking"
+      ],
+      "severity_levels": ["type_1", "type_2", "cyclothymic"],
+      "treatments": [
+        "Mood stabilizers",
+        "Antipsychotic medication",
+        "Psychotherapy",
+        "Family therapy",
+        "Lifestyle management"
+      ],
+      "description": "Mental disorder causing extreme mood swings including emotional highs and lows"
+    },
+    {
+      "id": "eating_disorder",
+      "name": "Eating Disorders",
+      "category": "eating_disorder",
+      "symptoms": [
+        "preoccupation with weight",
+        "distorted body image",
+        "restrictive eating",
+        "binge eating",
+        "purging behaviors",
+        "excessive exercise",
+        "fear of gaining weight",
+        "avoidance of eating",
+        "social withdrawal",
+        "physical complications"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Nutritional counseling",
+        "Psychotherapy",
+        "Cognitive Behavioral Therapy (CBT)",
+        "Family-based therapy",
+        "Medical monitoring"
+      ],
+      "description": "Serious conditions related to persistent eating behaviors that negatively impact health"
+    },
+    {
+      "id": "adhd",
+      "name": "Attention-Deficit/Hyperactivity Disorder",
+      "category": "neurodevelopmental_disorder",
+      "symptoms": [
+        "difficulty focusing",
+        "hyperactivity",
+        "impulsivity",
+        "forgetfulness",
+        "disorganization",
+        "restlessness",
+        "difficulty completing tasks",
+        "interrupting others",
+        "fidgeting",
+        "difficulty waiting turn"
+      ],
+      "severity_levels": ["mild", "moderate", "severe"],
+      "treatments": [
+        "Stimulant medication",
+        "Behavioral therapy",
+        "Cognitive Behavioral Therapy (CBT)",
+        "Organizational skills training",
+        "Parent training"
+      ],
+      "description": "Chronic condition including attention difficulty, hyperactivity, and impulsiveness"
+    },
+    {
+      "id": "insomnia",
+      "name": "Insomnia Disorder",
+      "category": "sleep_disorder",
+      "symptoms": [
+        "difficulty falling asleep",
+        "difficulty staying asleep",
+        "waking up too early",
+        "daytime fatigue",
+        "irritability",
+        "difficulty concentrating",
+        "worry about sleep",
+        "tension headaches",
+        "ongoing sleep troubles",
+        "decreased performance"
+      ],
+      "severity_levels": ["acute", "chronic"],
+      "treatments": [
+        "Cognitive Behavioral Therapy for Insomnia (CBT-I)",
+        "Sleep hygiene education",
+        "Relaxation techniques",
+        "Sleep medication (short-term)",
+        "Stimulus control therapy"
+      ],
+      "description": "Persistent problems falling and staying asleep"
+    }
+  ],
+  "symptom_relationships": [
+    {"symptom": "persistent sadness", "related_to": ["depression", "bipolar"]},
+    {"symptom": "excessive worry", "related_to": ["anxiety", "panic_disorder"]},
+    {"symptom": "panic attacks", "related_to": ["panic_disorder", "anxiety", "ptsd"]},
+    {"symptom": "flashbacks", "related_to": ["ptsd"]},
+    {"symptom": "intrusive thoughts", "related_to": ["ocd", "ptsd", "anxiety"]},
+    {"symptom": "mood swings", "related_to": ["bipolar", "depression"]},
+    {"symptom": "sleep problems", "related_to": ["insomnia", "depression", "anxiety"]},
+    {"symptom": "difficulty concentrating", "related_to": ["adhd", "depression", "anxiety"]},
+    {"symptom": "fear of social situations", "related_to": ["social_anxiety"]},
+    {"symptom": "distorted body image", "related_to": ["eating_disorder"]}
+  ]
+}
+
